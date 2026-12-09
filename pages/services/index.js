@@ -4,8 +4,8 @@ import SEO from "@/Components/SEO";
 import ConsultationButton from "@/Components/ConsultationButton";
 import { SERVICES, absoluteUrl, servicePath } from "@/lib/site";
 
-const title = "Business Systems, AI & Integration Services | Optimion";
-const description = "Explore Optimion services for business systems automation, Business Central, AI workflows, Power BI, CRM, APIs, and custom operational software.";
+const title = "Software Development & Integration Services | Optimion";
+const description = "Explore custom software development, web applications, SaaS products, ERP and CRM integrations, AI automation, and Power BI services from Optimion.";
 
 export default function ServicesPage() {
   const breadcrumb = {
@@ -19,7 +19,7 @@ export default function ServicesPage() {
   const itemList = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Optimion business systems services",
+    name: "Optimion software development services",
     itemListElement: SERVICES.map((service, index) => ({
       "@type": "ListItem",
       position: index + 1,
@@ -38,9 +38,9 @@ export default function ServicesPage() {
             <nav aria-label="Breadcrumb" className="mb-8 flex items-center gap-2 text-sm text-gray-400">
               <Link href="/" scroll className="hover:text-white">Home</Link><span aria-hidden="true">/</span><span className="text-gray-200">Services</span>
             </nav>
-            <p className="section-kicker">Enterprise systems capabilities</p>
-            <h1 className="max-w-5xl text-balance text-4xl font-semibold leading-tight text-white md:text-6xl">Engineering services for connected, reliable business operations.</h1>
-            <p className="mt-7 max-w-3xl text-xl leading-relaxed text-gray-300">Optimion designs and implements automation, integration, analytics, and custom software around the systems that run sales, operations, finance, inventory, and customer work.</p>
+            <p className="section-kicker">Our services</p>
+            <h1 className="max-w-5xl text-balance text-4xl font-semibold leading-tight text-white md:text-6xl">Custom software development and integration services</h1>
+            <p className="mt-7 max-w-3xl text-xl leading-relaxed text-gray-300">We design, build, and launch applications for your customers and your team. Our integration, automation, and reporting services connect those applications to the rest of your business.</p>
           </div>
         </section>
 
@@ -76,7 +76,7 @@ export default function ServicesPage() {
 
         <section className="px-6 pb-24 md:px-16 md:pb-32">
           <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 rounded-3xl border border-white/10 bg-gradient-to-br from-cyan-500/10 via-purple-500/10 to-pink-500/10 p-7 md:flex-row md:items-center md:p-10">
-            <div><h2 className="text-2xl font-semibold text-white">Start with the operational bottleneck.</h2><p className="mt-2 text-gray-300">We’ll map the systems involved and identify a practical first implementation.</p></div>
+            <div><h2 className="text-2xl font-semibold text-white">What would you like to build?</h2><p className="mt-2 text-gray-300">Tell us who will use it and what they need to do. We’ll help define the first release.</p></div>
             <ConsultationButton place="services_overview" />
           </div>
         </section>
