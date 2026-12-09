@@ -61,7 +61,7 @@ test("required mobile, tablet, and Windows desktop viewports remain usable", asy
     }
 
     await page.goto("/services");
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("Engineering services");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Custom software development and integration services");
     await expect(page.locator("main article")).toHaveCount(7);
     await expectNoOverflow(page);
 
