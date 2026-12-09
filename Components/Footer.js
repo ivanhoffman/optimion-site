@@ -15,8 +15,8 @@ export default function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 sm:grid-cols-2 lg:grid-cols-[1.25fr_1.15fr_0.8fr_0.9fr]">
         <div>
           <Link href="/" scroll aria-label="Optimion home"><Image src="/Optimi logo 2025 (10).png" alt="Optimion" width={140} height={34} className="h-7 w-auto" /></Link>
-          <p className="mt-4 max-w-sm leading-relaxed text-gray-400">AI automation, systems integration, ERP/CRM engineering, business intelligence, and custom operational software.</p>
-          <p className="mt-4 text-sm text-gray-500">We connect and automate the systems that run your business.</p>
+          <p className="mt-4 max-w-sm leading-relaxed text-gray-400">Custom software development for web applications, SaaS products, customer portals, and internal tools.</p>
+          <p className="mt-4 text-sm text-gray-500">We also connect business systems, automate workflows, and build dashboards.</p>
         </div>
         <div>
           <h2 className="text-sm font-semibold uppercase tracking-[0.16em] text-gray-300">Services</h2>

@@ -192,7 +192,7 @@ export default function Header() {
             <div className="flex items-start justify-between gap-6 border-b border-white/10 px-5 py-4 md:px-6">
               <div>
                 <p id="desktop-services-title" className="text-lg font-semibold text-white">Services</p>
-                <p className="mt-1 text-sm text-gray-400">Explore the systems, automation, data, and software capabilities Optimion provides.</p>
+                <p className="mt-1 text-sm text-gray-400">Explore custom software development, integrations, automation, and analytics.</p>
               </div>
               <button
                 ref={desktopServicesCloseRef}

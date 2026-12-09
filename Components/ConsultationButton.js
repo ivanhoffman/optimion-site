@@ -7,7 +7,7 @@ import { BOOKING_URL } from "@/lib/site";
 
 export default function ConsultationButton({
   place = "page",
-  label = "Book a Free Systems Consultation",
+  label = "Book a Free Consultation",
   compact = false,
   className = "",
 }) {

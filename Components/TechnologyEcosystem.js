@@ -13,8 +13,8 @@ export default function TechnologyEcosystem() {
       <div className="mx-auto max-w-7xl">
         <div className="max-w-4xl">
           <p className="section-kicker">Technology ecosystem</p>
-          <h2 className="section-title">We work with the systems your business already depends on.</h2>
-          <p className="mt-5 text-lg leading-relaxed text-gray-400">Optimion connects operational platforms across ERP, CRM, finance, data, commerce, communications, and Microsoft 365.</p>
+          <h2 className="section-title">The technology behind your application</h2>
+          <p className="mt-5 text-lg leading-relaxed text-gray-400">We choose the tools for your interface, backend, and database around your project and the systems you already use.</p>
         </div>
 
         <div role="tablist" aria-label="Technology categories" className="mt-10 flex gap-2 overflow-x-auto pb-2 md:flex-wrap md:overflow-visible">

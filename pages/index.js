@@ -13,9 +13,9 @@ import {
 } from "@/Components/HomeSections";
 import { absoluteUrl, CONTACT } from "@/lib/site";
 
-const title = "Optimion | AI Automation, Systems Integration & Business Intelligence";
+const title = "Custom Software Development | Optimion";
 const description =
-  "Optimion builds business automation, ERP and CRM integrations, Power BI reporting, AI workflows, APIs, and custom systems around the software you already use.";
+  "Optimion designs and builds custom web applications, SaaS products, and client portals. We connect them to your existing systems and automate routine work.";
 
 const organizationSchema = {
   "@context": "https://schema.org",

@@ -5,7 +5,7 @@ function buildLlmsTxt() {
   const technology = TECHNOLOGY_CATEGORIES.map((category) => `- ${category.name}: ${category.systems.join(", ")}`).join("\n");
   return `# Optimion
 
-Optimion is a business systems engineering company focused on AI automation, systems integration, ERP and CRM workflows, business intelligence, and custom operational software.
+Optimion is a custom software development company. We design and build web applications, SaaS products, customer portals, and internal tools. We also provide AI automation, ERP and CRM integrations, and business intelligence.
 
 ## Services
 - Services overview: ${SITE_URL}/services

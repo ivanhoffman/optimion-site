@@ -7,7 +7,7 @@ const services = [
   ["power-bi-business-intelligence", "Power BI & Business Intelligence"],
   ["crm-automation", "CRM Automation & Integration"],
   ["api-integrations", "API & Systems Integration"],
-  ["custom-business-software", "Custom Business Software"],
+  ["custom-business-software", "Custom Software Development"],
 ];
 
 const removedCaseStudyRoutes = [
@@ -72,7 +72,7 @@ test("D — service breadcrumbs use Home → Services → Current Service", asyn
     await expect(breadcrumb).toContainText(heading);
     await breadcrumb.getByRole("link", { name: "Services", exact: true }).click();
     await expect(page).toHaveURL(/\/services$/);
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("Engineering services");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Custom software development and integration services");
   }
 });
 
