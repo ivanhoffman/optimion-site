@@ -22,9 +22,9 @@ function HeroVisual() {
     { label: "AI Workflows", angle: 350, rFromRing: 12, dx: -14, anchor: "top" },
     { label: "ERP / CRM", angle: 50, rFromRing: 12, dx: -10, anchor: "auto" },
     { label: "API Integration", angle: 115, rFromRing: 12, dx: -92, anchor: "auto" },
-    { label: "Power BI", angle: 189, rFromRing: 12, dx: -12, anchor: "bottom" },
+    { label: "Portals", angle: 189, rFromRing: 12, dx: -12, anchor: "bottom" },
     {
-      label: "Operations",
+      label: "Web Apps",
       angle: 245,
       rFromRing: 0,
       dx: -130,
@@ -33,7 +33,7 @@ function HeroVisual() {
       anchor: "center",
     },
     {
-      label: "Automation",
+      label: "SaaS",
       angle: 310,
       rFromRing: 12,
       dx: -136,
@@ -229,7 +229,7 @@ export default function HeroSection() {
           viewport={{ once: true }}
           className="mb-5 text-sm font-medium uppercase tracking-[0.2em] text-cyan-300"
         >
-          AI • Automation • ERP/CRM • Business Intelligence
+          Custom Software Development
         </motion.p>
 
         <motion.h1
@@ -239,7 +239,7 @@ export default function HeroSection() {
           viewport={{ once: true }}
           className="text-balance text-4xl font-semibold leading-[1.08] text-white md:text-6xl"
         >
-          We connect and automate the systems that run your business.
+          We build software around the way you work.
         </motion.h1>
 
         <motion.p
@@ -249,7 +249,7 @@ export default function HeroSection() {
           viewport={{ once: true }}
           className="mt-6 max-w-2xl text-lg leading-relaxed text-gray-300 md:text-xl"
         >
-          Optimion designs integrations, AI workflows, dashboards, and custom business systems across CRM, ERP, finance, inventory, and operations.
+          Optimion designs and develops web apps, SaaS products, and customer portals. We take your idea from the first prototype to launch and connect it to the tools you already use.
         </motion.p>
 
         <motion.div
@@ -266,16 +266,16 @@ export default function HeroSection() {
             data-evt="cta_click"
             data-place="hero"
           >
-            Book a Free Systems Consultation
+            Book a Free Consultation
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </button>
-          <Link href="/services" className="inline-flex min-h-11 items-center justify-center rounded-md border border-neutral-700 bg-neutral-900 px-5 py-3 text-sm font-medium text-white transition hover:bg-neutral-800">
-            Explore Services
+          <Link href="/services/custom-business-software" className="inline-flex min-h-11 items-center justify-center rounded-md border border-neutral-700 bg-neutral-900 px-5 py-3 text-sm font-medium text-white transition hover:bg-neutral-800">
+            Explore Software Development
           </Link>
         </motion.div>
 
         <ul className="mt-9 flex max-w-2xl flex-wrap gap-x-5 gap-y-2 text-sm text-gray-400" aria-label="Technology experience">
-          {["Business Central", "Power Automate", "Power BI", "Azure", "Zoho", "Odoo", "APIs"].map((item) => <li key={item}>{item}</li>)}
+          {["React", "Next.js", "Node.js", "PostgreSQL", "Azure", "Business Central"].map((item) => <li key={item}>{item}</li>)}
         </ul>
       </div>
 
